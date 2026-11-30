@@ -18,7 +18,7 @@ def test_area_of_circle_positive_radius():
     # Act
     result = area_of_circle(radius)
 
-       # Assert
+    # Assert
     assert abs(result - 3.14159) < 1e-5
 
 
@@ -54,7 +54,7 @@ def test_get_nth_fibonacci_one():
     # Act
     result = get_nth_fibonacci(n)
 
- # Assert
+    # Assert
     assert result == 1
 
 
@@ -67,4 +67,4 @@ def test_get_nth_fibonacci_ten():
     result = get_nth_fibonacci(n)
 
     # Assert
-    assert result == 89
+    assert result == 55
